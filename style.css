@@ -1,0 +1,172 @@
+/* 🌌 FONDO GENERAL */
+body {
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    margin: 0;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    gap: 25px;
+}
+
+/* 🧮 CALCULADORA */
+.calculator {
+    background: linear-gradient(145deg, #2c2c54, #1e1e3f);
+    padding: 20px;
+    border-radius: 18px;
+    width: 360px;
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.6),
+        inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+/* DISPLAY */
+.display {
+    background: linear-gradient(145deg, #000000, #1a1a1a);
+    padding: 15px;
+    font-size: 24px;
+    border-radius: 12px;
+    text-align: right;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+    overflow-x: auto;
+}
+
+/* BOTONES */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+/* 🔘 BOTONES GENERALES (números) */
+button {
+    padding: 14px;
+    font-size: 15px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    color: white;
+
+    background: linear-gradient(145deg, #6a6afc, #3f3fbf);
+    box-shadow:
+        0 6px 12px rgba(0,0,0,0.5),
+        inset 0 1px 3px rgba(255,255,255,0.3);
+
+    transition: all 0.15s ease;
+}
+
+/* ✨ HOVER */
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.2);
+}
+
+/* 👇 CLICK */
+button:active {
+    transform: translateY(1px);
+    box-shadow:
+        inset 0 4px 8px rgba(0,0,0,0.6);
+}
+
+/* 🟠 OPERADORES (+ − × ÷) */
+.operator {
+    background: linear-gradient(145deg, #ffcc70, #ff9500);
+}
+
+/* 🟢 IGUAL */
+.equal {
+    background: linear-gradient(145deg, #4cff8f, #28a745);
+    grid-column: span 2;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* 🔴 BORRAR */
+.clear,
+.clear-history {
+    background: linear-gradient(145deg, #ff6a6a, #ff2d2d);
+}
+
+/* 🔵 FUNCIONES (log, ln, sin, cos, tan, √, x², %) */
+button:not(.operator):not(.equal):not(.clear):not(.clear-history) {
+    background: linear-gradient(145deg, #4facfe, #00c6ff);
+}
+
+
+/* EFECTO AL PASAR EL RATÓN */
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+/* EFECTO AL PULSAR */
+button:active {
+    transform: translateY(1px);
+    box-shadow: inset 0 3px 6px rgba(0,0,0,0.6);
+}
+
+/* OPERADORES */
+.operator {
+    background: linear-gradient(145deg, #ffb347, #ff9500);
+}
+
+/* IGUAL */
+.equal {
+    background: linear-gradient(145deg, #4cd964, #28a745);
+    grid-column: span 2;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* BORRAR */
+.clear,
+.clear-history {
+    background: linear-gradient(145deg, #ff5f6d, #ff3b30);
+}
+
+/* 📜 PANEL HISTORIAL */
+.history-panel {
+    background: linear-gradient(145deg, #2c2c54, #1e1e3f);
+    padding: 15px;
+    border-radius: 18px;
+    width: 230px;
+    height: 420px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+}
+
+.history-panel h3 {
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+/* HISTORIAL SCROLL */
+.history {
+    flex-grow: 1;
+    background: linear-gradient(145deg, #151526, #1f1f35);
+    padding: 10px;
+    border-radius: 12px;
+    font-size: 14px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* SCROLLBAR PERSONALIZADA */
+.history::-webkit-scrollbar {
+    width: 6px;
+}
+
+.history::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6a5acd, #483d8b);
+    border-radius: 10px;
+}
